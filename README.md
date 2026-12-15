@@ -290,6 +290,15 @@ pnpm test
 
 ---
 
+## 💖 Support
+
+If this project helps you, you can support its development:
+
+- 💙 **Donate**: [paypal.me/BiagioScaglia](https://paypal.me/BiagioScaglia)
+- 🟢 **Hire me on Fiverr**: [@biagio_scaglia](https://www.fiverr.com/biagio_scaglia)
+
+---
+
 ## License
 
 MIT © [Biagio Scaglia](https://github.com/biagio-scaglia)

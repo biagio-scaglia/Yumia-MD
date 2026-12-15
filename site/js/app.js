@@ -164,6 +164,8 @@ class YumiaDocsApp {
         </div>
         <div style="display: flex; gap: 1rem; align-items: center;">
           <a href="https://github.com/biagio-scaglia/Yumia-MD" target="_blank" rel="noopener noreferrer" style="color: var(--yumia-text-muted); text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;"><i class="fa-brands fa-github"></i> Repository</a>
+          <a href="https://www.fiverr.com/biagio_scaglia" target="_blank" rel="noopener noreferrer" style="color: var(--yumia-text-muted); text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;"><i class="fa-solid fa-briefcase"></i> Fiverr</a>
+          <a href="https://paypal.me/BiagioScaglia" target="_blank" rel="noopener noreferrer" style="color: var(--yumia-text-muted); text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;"><i class="fa-brands fa-paypal"></i> Donate</a>
           <a href="#playground" style="color: var(--yumia-text-muted); text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;"><i class="fa-solid fa-bolt"></i> Playground</a>
         </div>
       </footer>
@@ -211,6 +213,8 @@ class YumiaDocsApp {
         </div>
         <div style="display: flex; gap: 1rem; align-items: center;">
           <a href="https://github.com/biagio-scaglia/Yumia-MD" target="_blank" rel="noopener noreferrer" style="color: var(--yumia-text-muted); text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;"><i class="fa-brands fa-github"></i> Repository</a>
+          <a href="https://www.fiverr.com/biagio_scaglia" target="_blank" rel="noopener noreferrer" style="color: var(--yumia-text-muted); text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;"><i class="fa-solid fa-briefcase"></i> Fiverr</a>
+          <a href="https://paypal.me/BiagioScaglia" target="_blank" rel="noopener noreferrer" style="color: var(--yumia-text-muted); text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;"><i class="fa-brands fa-paypal"></i> Donate</a>
         </div>
       </footer>
     `;
