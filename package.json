@@ -40,5 +40,15 @@
   "homepage": "https://github.com/biagio-scaglia/Yumia-MD#readme",
   "bugs": {
     "url": "https://github.com/biagio-scaglia/Yumia-MD/issues"
-  }
+  },
+  "funding": [
+    {
+      "type": "paypal",
+      "url": "https://paypal.me/BiagioScaglia"
+    },
+    {
+      "type": "individual",
+      "url": "https://www.fiverr.com/biagio_scaglia"
+    }
+  ]
 }
